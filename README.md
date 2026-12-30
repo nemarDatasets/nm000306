@@ -23,6 +23,11 @@ Acquisition
   Sampling rate: 512.0 Hz
   Number of channels: 63
   Channel types: eeg=63
+  Channel names: inferred. The source files carry no labels. The names follow the
+    64-channel ANT Neuro waveguard cap without its EOG channel, the only one of
+    eight common caps whose layout explains the similarity between channels
+    (rank correlation 0.85; next manufacturer 0.41; random orders at most 0.09;
+    subjects 1 to 6). PO6 and PO8 fit equally well when swapped.
   Line frequency: 50.0 Hz
 
 Participants
